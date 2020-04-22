@@ -6,6 +6,18 @@
 - Short walkthrough of how QMK stores its configuration for keyboards.
 - Discuss next steps to automate the nerves base image to include upstream changes.
 
-### Action Items
+## Action Items
 - Alex to add the `any_color` type to PR [#12](https://github.com/ElixirSeattle/xebow/pull/12) and merge.
 - Chris to perform the renaming for issue [#10](https://github.com/ElixirSeattle/xebow/issues/10), including [nerves_system_kebow](https://github.com/ElixirSeattle/nerves_system_kebow) and releasing an updated Nerves artifact.
+
+## Resources
+
+- https://medium.com/swlh/building-a-keyboard-with-elixir-fc7bd3f60ec3
+- https://d2rormqr1qwzpz.cloudfront.net/photos/2018/09/10/103873-ctrl2.jpg
+- https://novelkeys.xyz/collections/switches
+- https://novelkeys.xyz/collections/diy-kits/products/gingham
+- https://i.redd.it/5qqkbwogutk31.jpg
+- https://rama.works/
+- https://rama.works/#/m60-a/
+- https://i.redd.it/8brxp461vud31.jpg
+- https://www.tindie.com/products/phoenixcnc/6-key-macro-keypad-with-rotary-encoder-and-display/
