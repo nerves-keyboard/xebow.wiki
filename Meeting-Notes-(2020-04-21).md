@@ -4,3 +4,4 @@
 - Discussion on feasibility of using OpenGL, maybe via scenic, for managing the canvas that keys are mapped against.
 - Discussion of PR #12.  Seems like a good improvement so far.  Will need to take many steps to eventually get to the final design.
 - Short walkthrough of how QMK stores its configuration for keyboards.
+- Discuss next steps to automate the nerves base image to include upstream changes.
