@@ -5,3 +5,7 @@
 - Discussion of PR #12.  Seems like a good improvement so far.  Will need to take many steps to eventually get to the final design.
 - Short walkthrough of how QMK stores its configuration for keyboards.
 - Discuss next steps to automate the nerves base image to include upstream changes.
+
+### Action Items
+- Alex to add the `any_color` type to PR [#12](https://github.com/ElixirSeattle/xebow/pull/12) and merge.
+- Chris to perform the renaming for issue [#10](https://github.com/ElixirSeattle/xebow/issues/10), including [nerves_system_kebow](https://github.com/ElixirSeattle/nerves_system_kebow) and releasing an updated Nerves artifact.
