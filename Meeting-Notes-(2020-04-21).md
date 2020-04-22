@@ -21,3 +21,44 @@
 - https://d2rormqr1qwzpz.cloudfront.net/photos/2018/09/10/103873-ctrl2.jpg
 - https://i.redd.it/5qqkbwogutk31.jpg
 - https://i.redd.it/8brxp461vud31.jpg
+
+## Research Notes
+
+_The following notes are from our keyboard demo by Chris_
+
+- Types of animations
+  - Slow color scroll left to right
+  - Need to separate the animation position from the LED position
+    - A full size keyboard (not Keybow) has keys offset but the animation looks fluid (not jagged diagonal)
+    - Currently run off the tick/speed context - can compute next pixel state from this
+    - Slow down/speed up with key sequence
+    - Change hue/saturation
+  - What it doesn’t do yet:
+    - Randomly switch the color of one key
+    - “Reactive animations” - When you press a key and it triggers an animation on that key or series of keys
+    - Heat map animation - The more you press certain keys the more they’re affected by the animation (light lingers around, changes hue, etc.)
+
+- Keyboards can come with light maps of which keys are alpha keys and which are modifiers
+- Keyboards come in lots of weird shapes (split, ergonomic), and QMK can support them
+- Intention to support more than just Keybow -> full keyboard with RGB matrix
+
+- Virtual rendering of animations (live view, scenic)
+- Animation editor software for creating animations
+- We should pull animations out to a separate library at some point
+
+- API - Can affect the animation from things happening elsewhere
+
+- Doesn’t need Z axis (i.e. LED cube), targeting a QMK competitor
+
+- Kinds of LEDs switches support
+  - Surface mount w/ cutout in housing
+  - Sub-surface mount (reverse mount) LEDs
+  - Switch w/ complete hole on one side of switch, through-hole LEDs
+
+Figuring out hardware. 3 parts:
+  - PCB
+    - Maybe or maybe not include hot-swap sockets
+  - Controller
+    - Maybe built onto the PCB rather than buy your own PI
+  - Case
+    - Aesthetics are important
