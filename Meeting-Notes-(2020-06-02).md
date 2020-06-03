@@ -9,6 +9,19 @@ Brainstorming
   - Implementation: Should an animation be a GenServer?
     - Pro: It could be a completely isolated component that can store its own internal state and emits messages (frames) to be rendered.
     - Con: Emitting messages introduces concurrency between an animation and the renderer and leaves the frames to the mercy of the scheduler (unpredictable timing -- and ordering if we support multiple animations running at once).
+- How can an animation know when to draw the next frame, and/or what the frame's content should be, when an event is received?
+- Do we need a render `Engine` to control timing, which animations are running, animation blending?
+  - Should we have the concept of "base" properties that live inside an animation and have a "global" scaling factor for those properties that the engine can control?
+    - Probably not. It would be cool if each animation could receive events and modify its own properties.
+  - There are some animations that don't actually need to animate (solid colors). Do we really need to be requesting a next frame for these animations?
+    - An animation could return a term for not having a new frame to render.
+    - The compiler may already optimize for this case if the current frame is passed to the renderer as the next frame because it should be passing a pointer to the same data.
+  - What if the animation sent out a "program" (instruction set) to the render engine instead of frames?
+- Integer rollover is a potential issue in a tick-based system, which could cause an animation glitch when the rollover happens.
+  - It should be very infrequent, but we know it will happen at some point.
+  - If we care about mitigating this, one way we could solve it is by allowing an animation designer to specify the tick where resetting the tick counter is seamless.
+  - We could also use a timestamp rather than an integer.
+  - Another option is to compute a delta value every time a frame is received rather than using a tick number.
 
 ## Action Items
 - Spike some of the ideas from today's call.
