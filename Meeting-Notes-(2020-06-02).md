@@ -43,7 +43,8 @@ QMK
 
 
 ## Action Items
-- Spike some of the ideas from today's call.
+- Chris: Spike some of the ideas from today's call.
+- Nick: Play with vector space ideas.
 
 ## Resources
 - [QMK animation implementation](https://github.com/qmk/qmk_firmware/blob/master/quantum/rgb_matrix_animations/solid_reactive_nexus.h)
