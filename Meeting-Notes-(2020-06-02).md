@@ -4,6 +4,8 @@ Brainstorming
 - Does [chameleon](https://hex.pm/packages/chameleon) in its current state help us with pixel blending?
 - `Animation` vs `Effect` - Should frame-based animations be a different system than the math-based animations?
 - Should an animation have a black box state field that it can store state in that nothing else can access?
+  - How do we support something like [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life) that relies on previous pixel state?
+  - How do we support the [Simon](https://en.wikipedia.org/wiki/Simon_(game)) game?
 - Animations as a black box in general?
   - The overall consensus seems to be yes, conceptually.
   - Implementation: Should an animation be a GenServer?
@@ -22,6 +24,10 @@ Brainstorming
   - If we care about mitigating this, one way we could solve it is by allowing an animation designer to specify the tick where resetting the tick counter is seamless.
   - We could also use a timestamp rather than an integer.
   - Another option is to compute a delta value every time a frame is received rather than using a tick number.
+- How do we integrate key presses into the system?
+  - Pub/sub system? A "key publisher"?
+  - An animation could subscribe to the key presses it cares about, for example.
+  - Bus architecture is also great for time-of-day based events.
 
 ## Action Items
 - Spike some of the ideas from today's call.
