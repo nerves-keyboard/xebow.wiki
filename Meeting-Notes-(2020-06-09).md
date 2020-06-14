@@ -20,4 +20,4 @@ Choc low-profile mechanical keyboard switches
 - [link](https://novelkeys.xyz/products/kailh-low-profile-switches)
 
 PCB design
-- [KiCad](https://kicad-pcb.org/)
+- [KiCad](https://kicad-pcb.org/) vs. [Eagle](https://www.autodesk.com/products/eagle/overview)
