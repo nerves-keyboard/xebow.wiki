@@ -9,3 +9,5 @@ Demo from Chris: What he's done the past week with animations
   - `init_state` and `next_state` should probably be called `new` and `render`, respectively.
   - `render` implies "do not block inside this function call (a good thing).
   - This effect can be stateless if the random color is generated at the beginning of `render`, because it's a fast operation.
+  - On `key_pressed` set `next_call` property to `0` so that `render` gets scheduled immediately.
+  - In addition to handling key presses, we would also want to handle key codes (i.e. [AFK](https://github.com/doughsay/afk)). We would want to know which key was pressed on which layer.
