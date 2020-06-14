@@ -12,5 +12,12 @@ Demo from Chris: What he's done the past week with animations
   - On `key_pressed` set `next_call` property to `0` so that `render` gets scheduled immediately.
   - In addition to handling key presses, we would also want to handle key codes (i.e. [AFK](https://github.com/doughsay/afk)). We would want to know which key was pressed on which layer.
 
-TMK USB-USB adapter <sup>[link](https://www.1upkeyboards.com/shop/controllers/usb-to-usb-converter/)</sup>
+TMK USB-USB adapter
 - Turn a USB keyboard into a programmable keyboard.
+- [link](https://www.1upkeyboards.com/shop/controllers/usb-to-usb-converter/)
+
+Choc low-profile mechanical keyboard switches
+- [link](https://novelkeys.xyz/products/kailh-low-profile-switches)
+
+PCB design
+- [KiCad](https://kicad-pcb.org/)
