@@ -49,3 +49,7 @@ QMK
 ## Resources
 - [QMK animation implementation](https://github.com/qmk/qmk_firmware/blob/master/quantum/rgb_matrix_animations/solid_reactive_nexus.h)
 - [QMK effect runners](https://github.com/qmk/qmk_firmware/tree/master/quantum/rgb_matrix_runners)
+
+### Architecture brainstorming
+
+![Architecture](images/2020-06-02-01.png)
