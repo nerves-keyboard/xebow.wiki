@@ -1,6 +1,7 @@
 ## Meeting Notes
 ### LiveView keyboard simulator
 - Spike at: https://github.com/doughsay/rgb_matrix_simulator
+- [Screenshot](#liveview-keyboard-simulator-1)
 - It's diverging off the path from Xebow and needs to be brought back in.
 - Effects can now have their own properties, and the LiveView app can help configure those properties.
   - Specified with the `field` macro in an `Effect` module.
@@ -54,6 +55,7 @@
 - What if Xebow exposed a pub/sub mechanism [for key presses] for the apps to use?
 - [keys.ex](https://github.com/ElixirSeattle/xebow/blob/236b899a97366206722ef064522cdf8ad2a70919/lib/xebow/keys.ex) - Serves as an interface that maps physical pins to a key map and state changes.
   - [AFK](https://github.com/doughsay/afk) stores keyboard state.
+- [Architecture diagram](#architecture-diagram-brainstorming)
 
 ### How to send context back to the Keybow hardware from the USB host?
 - We've discussed this before ([2020-04-07](https://github.com/ElixirSeattle/xebow/wiki/Meeting-Notes-(2020-04-07))) and decided to defer it so far due to the complexity.
@@ -81,3 +83,11 @@
 - [USB HID Descriptor Tool](https://www.usb.org/document-library/hid-descriptor-tool)
 - [pid.codes](http://pid.codes/) - Registry of USB PID codes for open source hardware.
 - [USB developer info](https://usb.org/developers)
+
+### LiveView keyboard simulator
+
+![LiveView keyboard simulator](images/2020-06-23-01.jpg)
+
+### Architecture diagram (brainstorming)
+
+![Architecture diagram](images/2020-06-23-02.png)
