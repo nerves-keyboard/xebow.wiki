@@ -1,11 +1,12 @@
-LiveView keyboard simulator
+## Meeting Notes
+### LiveView keyboard simulator
 - Spike at: https://github.com/doughsay/rgb_matrix_simulator
 - It's diverging off the path from Xebow and needs to be brought back in.
 - Effects can now have their own properties, and the LiveView app can help configure those properties.
   - Specified with the `field` macro in an `Effect` module.
 - The simulator could be served from the Xebow and used to configure it.
 
-Considering where we've gone, what is the purpose of Xebow now?
+### Considering where we've gone, what is the purpose of Xebow now?
 - Daniel's original idea was an education platform and a framework for learning to build hardware projects.
 - Lately we've focusing a lot on turning it into a mechanical keyboard (Chris).
 - We need a unified way of describing keyboard layouts for all of these use cases.
@@ -14,7 +15,7 @@ Considering where we've gone, what is the purpose of Xebow now?
 - We need a way to have a faster development feedback cycle when working on a LiveView app that runs on the hardware.
   - Do we need a full simulator for this? And how difficult would it be?
 
-Layouts
+### Layouts
 - Currently made up with `KeyWithLED` structs.
   - The order of this list is {y, x} (not {x, y}) due to the way the LEDs are arranged on the Keybow's SPI bus. We should probably use {x, y} and push the translation closer to the SPI GenServer.
 - Should we have a layout library?
@@ -37,7 +38,7 @@ Layouts
   - Used to generate the [heatmap](https://www.reddit.com/r/olkb/comments/g9wi6n/is_this_behaviour_normal_for_the_heatmap_lighting/) effect: The more you type on a spot, the "hotter" it gets and it bleeds outward.
   - Do we have a better way to do this with opaque state in `Animation` and receiving & tracking event coordinates?
 
-[PR #33](https://github.com/ElixirSeattle/xebow/pull/33) - Refactor: Separate the render engine from the hardware
+### [PR #33](https://github.com/ElixirSeattle/xebow/pull/33) - Refactor: Separate the render engine from the hardware
 - Out of scope, but important stuff:
   - The engine still needs to be able to play multiple animations, and suspend/stop animations.
   - Cycling to previous & next animations should probably be the application's responsibility rather than the engine's.
@@ -46,7 +47,7 @@ Layouts
 - Outputs implement the `Paintable` behaviour, which means the module has a function the engine can call to push a frame of pixels to it (i.e. LiveView doesn't have to worry about animation timing for each socket).
 - A `Paintable` module is responsible for translating the frame of pixels to the physical hardware.
 
-Xebow application architecture brainstorming
+### Xebow application architecture brainstorming
 - Xebow could run multiple applications (i.e. you could shut down nerves-keyboard and run Simple Simon on the same hardware).
 - Maybe Xebow could utilize [`Application`](https://hexdocs.pm/elixir/Application.html#start/2) to start/stop these apps on the Keybow hardware.
   - Can they run as "extra_applications"?
@@ -54,7 +55,7 @@ Xebow application architecture brainstorming
 - [keys.ex](https://github.com/ElixirSeattle/xebow/blob/236b899a97366206722ef064522cdf8ad2a70919/lib/xebow/keys.ex) - Serves as an interface that maps physical pins to a key map and state changes.
   - [AFK](https://github.com/doughsay/afk) stores keyboard state.
 
-How to send context back to the Keybow hardware from the USB host?
+### How to send context back to the Keybow hardware from the USB host?
 - We've discussed this before ([2020-04-07](https://github.com/ElixirSeattle/xebow/wiki/Meeting-Notes-(2020-04-07))) and decided to defer it so far due to the complexity.
 - [Wacom tablets](https://www.wacom.com/en-us/products/pen-tablets) do this, for example.
 - Would need to write an application that runs on the host that can send data back to the Keybow.
