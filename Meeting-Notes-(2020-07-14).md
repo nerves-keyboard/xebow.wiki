@@ -99,3 +99,17 @@
 - Remove `render_in` delay from `Animation.new`. [#66](https://github.com/ElixirSeattle/xebow/issues/66)
 - Any time someone registers the engine can call the paint function as part of registration. [#80](https://github.com/ElixirSeattle/xebow/issues/80)
 - Move reading the config from the engine to the application and see the web UI performance improves.
+
+## Resources
+
+### Architecture diagram
+
+![architecture](https://user-images.githubusercontent.com/4755047/87480338-f5c71580-c5e1-11ea-8abc-f78ca3e307d9.png)
+
+### Keyboard diagram
+
+![Keyboard diagram](https://user-images.githubusercontent.com/4755047/87503493-3c843200-c619-11ea-9219-5c9d6475b94f.png)
+
+### Orchestration diagram
+
+![Orchestration diagram](https://user-images.githubusercontent.com/4755047/87503501-427a1300-c619-11ea-8310-132d3037e42d.png)
