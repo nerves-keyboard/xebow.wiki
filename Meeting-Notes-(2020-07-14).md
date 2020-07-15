@@ -60,6 +60,11 @@
 - This is going to be the entry point for users and contributors, especially if they don't have the hardware yet.
 - Hardware emulation
   - Have the 10-key on a regular keyboard act like pressing keys on the Keyboard.
+- Use the key CSS from Excalibur, listed in [#78](https://github.com/ElixirSeattle/xebow/issues/78#issuecomment-658521570).
+- It would be nice to persist the configuration to disk.
+- Where do we store the animation name?
+  - A `name` function or macro in the animation implementation? (Parsing the module name is probably less desirable.)
+- Animation fields are a point of messiness we need to figure out how to clean up.
 
 ### Credo
 - Just install and run with the standard config.
