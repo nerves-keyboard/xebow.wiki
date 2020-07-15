@@ -1,4 +1,5 @@
 ## Meeting Notes
+
 ### Architecture discussion
 - [PR 77](https://github.com/ElixirSeattle/xebow/pull/77) - Diagram
 - Remove `render_in` delay from `Animation.new`. We can't think of a use case for this.
@@ -40,8 +41,39 @@
     - tl;dr We're deferring this convo.
     - Xebow `Layout` is meant to be a unified layout library that can support layouts of any components.
       - Unified description of a physical keyboard.
+  - What if layouts contained one or more layers?
+    - Each layer has a similar group of elements (input layer, LED layer).
+    - The top-level `Layout` is then a container of layers.
+    - Decouple the elements of one layer knowing about the elements in another layer.
+      - BUT, the way layouts currently work contain the mappings between elements as an optimization.
+      - Raycast from each LEDs position to where an event (key press) happened.
+        - Might not be necessary. The LEDs are always under the keys on mechanical keyboards.
+        - The mapping is already calculated at layout initialization time.
+  - We can shelve layout architecture for later.
 
+### Web UI
+- Data transfer for a constant animation is about 130KB/s.
+- It's bogging down when multiple browsers are open and the config is being changed.
+  - `phx-debounce` didn't affect this.
+  - Move reading the config from the engine to the application and see if it gets better.
+    - We could add a second layer of debouncing at this layer if we need to.
+- This is going to be the entry point for users and contributors, especially if they don't have the hardware yet.
+- Hardware emulation
+  - Have the 10-key on a regular keyboard act like pressing keys on the Keyboard.
+
+### Credo
+- Just install and run with the standard config.
+- How much should we enforce / should we have more lenient standards for an OSS community (than corporations typically use)?
+  - If there's a credo blocker, give the contributor the option to fix themselves or have us fix?
+  - Merge their PR to master (bypass merge restrictions) and a maintainer commits the fix.
+  - Do we want to use a develop branch? (Probably not)
+    - Do GitHub releases at known good commits.
+
+## Priorities
+1. Refactor the hot path around the API and performance improvements.
+2. Build out the web UI.
 
 ## Action items
 - Remove `render_in` delay from `Animation.new`. [#66](https://github.com/ElixirSeattle/xebow/issues/66)
 - Any time someone registers the engine can call the paint function as part of registration. [#80](https://github.com/ElixirSeattle/xebow/issues/80)
+- Move reading the config from the engine to the application and see the web UI performance improves.
