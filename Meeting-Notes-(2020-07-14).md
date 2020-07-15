@@ -86,6 +86,11 @@
   - Should `Keyboard` have public functions to pause/unpause sending HID reports?
   - Hid report gotcha: Don't want to shut down in the middle of holding down a key or else it gets stuck down.
 
+### Testing
+- Bring the engine tests back.
+- Need to write more tests and mock the hardware.
+- As we're refactoring, that's a good time to be adding tests around the code that's been modified.
+
 ## Priorities
 1. Refactor the hot path around the API and performance improvements.
 2. Build out the web UI.
