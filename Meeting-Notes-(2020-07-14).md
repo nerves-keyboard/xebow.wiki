@@ -69,6 +69,18 @@
   - Do we want to use a develop branch? (Probably not)
     - Do GitHub releases at known good commits.
 
+### Keyboard
+- Separate out the `Circuits.GPIO` (key scan) part from the thing doing the AFK state handling.
+- We should be able to open the web UI and emulate the calls to AFK / HID reports.
+  - Have a log these go to that you can see.
+  - People who don't have the hardware wouldn't be able to see this unless we emulate it.
+- This could be part of the application orchestration layer.
+  - Be able to shut down the keyboard application and start up the Simon game.
+  - Orchestration layer routes input events (key presses) to the right application.
+  - Multiple applications could accept key presses at the same time; it's probably more convenient for only one to receive events at a time.
+  - Should `Keyboard` have public functions to pause/unpause sending HID reports?
+  - Hid report gotcha: Don't want to shut down in the middle of holding down a key or else it gets stuck down.
+
 ## Priorities
 1. Refactor the hot path around the API and performance improvements.
 2. Build out the web UI.
