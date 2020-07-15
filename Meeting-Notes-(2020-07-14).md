@@ -1,7 +1,8 @@
 ## Meeting Notes
 
 ### Architecture discussion
-- [PR 77](https://github.com/ElixirSeattle/xebow/pull/77) - Diagram
+- [Diagram](#architecture-diagram)
+- [PR 77](https://github.com/ElixirSeattle/xebow/pull/77) - Architecture draft
 - Remove `render_in` delay from `Animation.new`. We can't think of a use case for this.
   - The initial delay was intended to be the animation implementer's decision.
 - Should we model playing animations as a stack?
