@@ -3,6 +3,7 @@ Welcome to the xebow wiki!
 * [Wireframes](https://www.figma.com/file/RMYWHeXJoDErWii1jm8C7k/Xebow)
 
 ## Meeting Notes
+* [[Meeting Notes (2020 08 04)]]
 * [[Meeting Notes (2020 07 14)]]
 * [[Meeting Notes (2020 06 23)]]
 * [[Meeting Notes (2020 06 09)]]
