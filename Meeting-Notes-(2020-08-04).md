@@ -27,6 +27,10 @@
 - Add the ability to change the USB Ethernet endpoint mode (Auto/RNDIS/NCM).
 
 ### Building a keyboard
+- A 14"x5.25" PCB is very reasonably priced from [JLCPCB](https://jlcpcb.com/).
+- We could make a prototype PCB and avoid populating all of the components (i.e. keys) to save cost while iterating on the software.
+- TI makes the [LM8330](https://www.ti.com/lit/ds/symlink/lm8330.pdf), a keypad controller that supports a full 104 key keyboard and has builtin debouncing.
+- We need to brush up on the article on how to build a mechanical keyboard PCB in KiCad.
 
 ## Action Items
 
@@ -37,3 +41,4 @@
 ## Resources
 - [AFK scancodes](https://github.com/doughsay/afk/blob/master/lib/afk/scancode.ex)
 - [TI LM8330 keypad controller IC](https://www.ti.com/lit/ds/symlink/lm8330.pdf)
+- Building a mechanical keyboard PCB article (TBD)
