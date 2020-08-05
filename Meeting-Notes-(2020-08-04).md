@@ -36,6 +36,7 @@
 
 - (Alex) Convert next iteration of wireframes to feature tickets.
 - (Jesse) Open a PR for the animation config work.
+- (Chris) Find the article on building a mechanical keyboard PCB.
 - Learn KiCad, possibly in a workshop session.
 
 ## Resources
