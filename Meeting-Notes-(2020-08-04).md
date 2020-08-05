@@ -4,9 +4,9 @@
 - Requires `Nerves.Runtime.validate_firmware()` to be run from IEx on the target if upgrading a pre-2.0.0 system via SSH.
 - Not an issue if burning an SD card.
 
-### Design discussion
+### UI design discussion
 - [Wireframes](https://www.figma.com/file/RMYWHeXJoDErWii1jm8C7k/Xebow)
-- Animations page
+- Animations
   - [First iteration](https://www.figma.com/file/RMYWHeXJoDErWii1jm8C7k/Xebow?node-id=41%3A0) can launch as enable/disable sliders.
   - Users should be able to customize and store animation configurations in this screen.
   - Users should be able to duplicate animations and set different configurations. They could create two hue wave animations that animate in different directions when they start playing.
