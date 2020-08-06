@@ -42,4 +42,4 @@
 ## Resources
 - [AFK scancodes](https://github.com/doughsay/afk/blob/master/lib/afk/scancode.ex)
 - [TI LM8330 keypad controller IC](https://www.ti.com/lit/ds/symlink/lm8330.pdf)
-- Building a mechanical keyboard PCB article (TBD)
+- [PCB Designer Guide](https://wiki.ai03.com/books/pcb-design/chapter/pcb-designer-guide)
