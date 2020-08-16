@@ -9,6 +9,7 @@
 - CI
   - We're checking tests, dialyzer, credo, formatting.
   - GitHub Actions is close to releasing [composite steps](https://docs.github.com/en/actions/creating-actions/creating-a-composite-run-steps-action).
+    - [#646](https://github.com/actions/runner/issues/646): Next Steps for Fully Functioning Composite Actions
   - [AFK's CI](https://github.com/doughsay/afk/blob/629ee4b270a6422e9485060c4abe381d98c8acd6/.github/workflows/ci.yml) is being prepped for this refactor.
   - What are we doing for CSS/Javascript around CI?
     - Enforcing style: [ESLint](https://eslint.org/), [prettier](https://prettier.io/)
@@ -18,3 +19,10 @@
       - [Cypress](https://www.cypress.io/) - Browser automation, similar to [Selenium](https://www.selenium.dev/).
       - This might not be worth the effort yet.
       - The LiveView tests are a perfect place to start for now.
+- KiCad / PCB
+  - Nobody has started working on KiCad yet.
+  - Keyboard [PCB Designer Guide](https://wiki.ai03.com/books/pcb-design/chapter/pcb-designer-guide)
+  - Matrix design
+    - Put a diode in the matrix for every switch to prevent [ghosting](http://blog.komar.be/how-to-make-a-keyboard-the-matrix/).
+    - How does this relate to the TI [LM8330](https://www.ti.com/lit/ds/symlink/lm8330.pdf) keypad controller?
+      - Can't find a diagram in the datasheet showing the diode in the matrix, but that doesn't mean it's not necessary.
