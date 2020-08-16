@@ -31,7 +31,16 @@
       - We poll to get data out of the matrix IC.
       - The IC has a buffer that stores the key events.
       - The way we've been doing matrix scanning so far, we support pressing all of the keys at once; there is no key limit.
+  - The Keybow is using Kailh hot swap sockets. (People have repurposed SIP sockets for keyboard keys, but they're not designed for that.)
+  - It would be good to have hot-swap switches on the prototype board.
+- Scan rate
+  - Want more than a 1000Hz poll rate to be competitive with other keyboards (it's a marketing thing).
+  - We could have more than one scan matrix for the keys if necessary.
+  - Can't seem to find the scan time of the TI chip. Might have to get one and measure it.
+- LEDs
+  - 
 
 ## Resources
 
 - [Magicforce 64 keyboard](https://www.amazon.com/Qisan-Mechanical-Keyboard-68-Keys-Magicforce/dp/B01E8KO2B0)
+- [Kailh hot-swappable sockets](https://www.amazon.com/Hot-swappable-Socket-CPG151101S11-Mechanical-Keyboard/dp/B07K8CCMQZ) (50 pcs)
