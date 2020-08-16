@@ -16,3 +16,5 @@
     - Prettier will take a lot of configuration because out of the box it doesn't follow the Phoenix Javascript style.
     - How are we testing that the UI does what it's supposed to do?
       - [Cypress](https://www.cypress.io/) - Browser automation, similar to [Selenium](https://www.selenium.dev/).
+      - This might not be worth the effort yet.
+      - The LiveView tests are a perfect place to start for now.
