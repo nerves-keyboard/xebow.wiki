@@ -58,7 +58,15 @@
   - [Hall effect keyboard](https://www.theverge.com/circuitbreaker/2019/8/1/20747554/keystone-keyboard-input-club-kickstarter-beam-spring-hall-effect-silo-switches)
   - [The Silo Beam Switch](https://kono.store/blogs/keyboards/silo-beam)
 
+## Action Items
+
+- Learn KiCad
+
 ## Resources
 
+- [PCB Designer Guide](https://wiki.ai03.com/books/pcb-design/chapter/pcb-designer-guide)
+- [Scan matrix ghosting](http://blog.komar.be/how-to-make-a-keyboard-the-matrix/)
 - [Magicforce 64 keyboard](https://www.amazon.com/Qisan-Mechanical-Keyboard-68-Keys-Magicforce/dp/B01E8KO2B0)
 - [Kailh hot-swappable sockets](https://www.amazon.com/Hot-swappable-Socket-CPG151101S11-Mechanical-Keyboard/dp/B07K8CCMQZ) (50 pcs)
+- [TI LM8330 keypad controller](https://www.ti.com/lit/ds/symlink/lm8330.pdf)
+- [IS31FL3733 LED matrix driver](http://www.issi.com/WW/pdf/IS31FL3733.pdf)
