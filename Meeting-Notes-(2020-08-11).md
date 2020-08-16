@@ -24,5 +24,14 @@
   - Keyboard [PCB Designer Guide](https://wiki.ai03.com/books/pcb-design/chapter/pcb-designer-guide)
   - Matrix design
     - Put a diode in the matrix for every switch to prevent [ghosting](http://blog.komar.be/how-to-make-a-keyboard-the-matrix/).
+      - There are also ways in software to prevent ghosting. QMK has it. But we should build it out the right way.
     - How does this relate to the TI [LM8330](https://www.ti.com/lit/ds/symlink/lm8330.pdf) keypad controller?
       - Can't find a diagram in the datasheet showing the diode in the matrix, but that doesn't mean it's not necessary.
+      - We should design the matrix to include the diodes where it's supposed to.
+      - We poll to get data out of the matrix IC.
+      - The IC has a buffer that stores the key events.
+      - The way we've been doing matrix scanning so far, we support pressing all of the keys at once; there is no key limit.
+
+## Resources
+
+- [Magicforce 64 keyboard](https://www.amazon.com/Qisan-Mechanical-Keyboard-68-Keys-Magicforce/dp/B01E8KO2B0)
