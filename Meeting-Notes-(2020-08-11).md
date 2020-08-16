@@ -37,8 +37,26 @@
   - Want more than a 1000Hz poll rate to be competitive with other keyboards (it's a marketing thing).
   - We could have more than one scan matrix for the keys if necessary.
   - Can't seem to find the scan time of the TI chip. Might have to get one and measure it.
+  - Is "1000Hz polling" the USB polling rate rather than the scan matrix rate?
+    - On USB the host controller has to ask for data; the device can't send data unless data is requested.
+  - We want to minimize the time a key is pressed to the time a HID event is reported.
+    - A 1KHz polling rate is 1 report per millisecond. Nerves should be able to handle this based on what Alex has seen on the oscilloscope.
+    - It doesn't prevent the odd hiccup though.
+    - We could detect a user's hand near the keyboard by detuning a capacitive touch sensor. The sensor could be the entire keyboard. [TI demo](https://youtu.be/8lGWmBs5D7Y?t=153)
+    - Using the web interface or firmware uploading are things that could cause slow-downs.
+    - A "gaming mode" switch could tell the keyboard to reduce its background processes.
 - LEDs
-  - 
+  - Find the SPI LEDs the Keybow is using.
+    - These LEDs are probably acting as cascaded shift registers, so the data has to be clocked through one LED to the next.
+    - For prototyping we would have to populate these in sequence down the chain, because a break in the serial chain will not allow data to flow to downstream LEDs.
+  - [IS31FL3733](http://www.issi.com/WW/pdf/IS31FL3733.pdf) matrix LED driver IC. Used on the Massdrop Ctrl.
+    - We should be able to populate an arbitrary number of these for prototyping in any order.
+    - Hopefully the matrix scans far faster than we push animation data to it. If not, there is a chance we could get a rolling shutter effect, or other animation glitches.
+    - Has PWM for brightness so we could control the brightness of the keyboard separate from the animations. We wouldn't have to edit the animations to change the brightness.
+    - We could detect ambient light with a sensor.
+- Hall effect switches
+  - [Hall effect keyboard](https://www.theverge.com/circuitbreaker/2019/8/1/20747554/keystone-keyboard-input-club-kickstarter-beam-spring-hall-effect-silo-switches)
+  - [The Silo Beam Switch](https://kono.store/blogs/keyboards/silo-beam)
 
 ## Resources
 
