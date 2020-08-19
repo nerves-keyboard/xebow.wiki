@@ -15,6 +15,7 @@
   - Processor
     - May need to use a pin header or flat flex cable that allows us to put the system processor on a separate board to avoid interfering with the keys.
     - Or make a space at the top of the keyboard for the controller.
+  - Multiple schematic pages? Use [hierarchical sheets](https://www.re-innovation.co.uk/docs/multiple-sheet-schematics-in-kicad/).
 - LEDs
   - The RGB LEDs can consume 20-30mA of current.
     - This would be about 4 amps for all of the LEDs at full brightness.
@@ -28,8 +29,22 @@
     - We don't currently support reading these values from the O/S.
   - Each matrix driver is 12x16. We probably need to swap the rows/columns so we get 15 lines down the 5 rows of keys (R+G+B * 5 = 15) and 8 lines across the columns of keys.
     - This configuration also leaves some spare columns left over for expanding the key count (i.e. F-keys) without redesigning the entire matrix.
+- MX switches
+  - Not all switches have an LED cutout.
+  - Some keys have plastic lenses for the reverse-mount LEDs.
+  - We're intending to design for switches that work with surface mount LEDs.
+    - [Kailh switches](https://novelkeys.xyz/collections/switches/products/kailh-speed-switches) should be compatible.
+  - Compatibility with through-hole LEDs?
+    - Don't think they would work with hot-swap switches.
+- Dev board controller
+  - Designed the controller (Raspberry Pi, BeagleBone Black) to be mounted to the dev board with standoffs, not electrically connected.
+  - Headers from the matrices are exposed on the dev board, which can be jumpered to the controller.
+  - This allows flexibility for prototyping, since we may not be satisfied with the initial wiring. We can also connect other devices to the board this way, or bypass the ISSI LED drivers and drive the LEDs with something else.
+- [Cockatrice](https://elixirconf.com/2019/speakers/51) - FPGA project that lets you program FPGAs in Elixir.
+
 
 ## Resources
 
 - [APA102 RGB LEDs](https://www.alibaba.com/product-detail/Czinelight-Wholesale-Apa102-2020-Smd-Rgb_1600096676580.html)
 - [Wurth 150352M173300 RGB LEDs](https://www.digikey.com/product-detail/en/w-rth-elektronik/150352M173300/732-11999-1-ND/8557209)
+- [KiCad hierarchical sheets](https://www.re-innovation.co.uk/docs/multiple-sheet-schematics-in-kicad/)
