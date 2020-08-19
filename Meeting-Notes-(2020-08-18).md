@@ -19,5 +19,8 @@
   - The RGB LEDs can consume 20-30mA of current.
     - This would be about 4 amps for all of the LEDs at full brightness.
     - This would exceed the USB 2.0 current limit.
-    - We could put an artificial limit on the brightness to reduce current consumption.
-   
+    - We could put an artificial limit on the brightness to reduce current consumption. To the user it's 0-100% brightness, but we set in hardware what the max brightness value we send to the LED matrix drivers.
+  - The Keybow uses [APA102](https://www.alibaba.com/product-detail/Czinelight-Wholesale-Apa102-2020-Smd-Rgb_1600096676580.html) LEDs.
+    - They're probably too small to hand-solder (hand-reflow).
+    - They work by chaining them together and shifting serial data through the chain. Not great for prototyping because we have to populate them in the order they're wired together if we only want to test a few of them on the board to start out.
+  - [Wurth 150352M173300](https://www.digikey.com/product-detail/en/w-rth-elektronik/150352M173300/732-11999-1-ND/8557209) LEDs should be compatible with the ISSI driver IC.
