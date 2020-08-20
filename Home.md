@@ -6,6 +6,7 @@ Welcome to the xebow wiki!
 * [Elixir Mix 102: Nerves Powered Mechanical Keyboards with Chris Dosé](https://pca.st/1ydom0vn)
 
 ## Meeting Notes
+* [[Meeting Notes (2020 08 18)]]
 * [[Meeting Notes (2020 08 11)]]
 * [[Meeting Notes (2020 08 04)]]
 * [[Meeting Notes (2020 07 14)]]
