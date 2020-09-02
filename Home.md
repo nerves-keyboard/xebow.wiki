@@ -4,6 +4,7 @@ Welcome to the xebow wiki!
 
 ## Media
 * [Elixir Mix 102: Nerves Powered Mechanical Keyboards with Chris Dosé](https://pca.st/1ydom0vn)
+* [Nerves-keyboard - Running a mechanical keyboard with Elixir](https://underjord.io/nerves-keyboard-running-a-mechanical-keyboard-with-elixir.html)
 
 ## Meeting Notes
 * [[Meeting Notes (2020 08 18)]]
