@@ -7,6 +7,7 @@ Welcome to the xebow wiki!
 * [Nerves-keyboard - Running a mechanical keyboard with Elixir](https://underjord.io/nerves-keyboard-running-a-mechanical-keyboard-with-elixir.html)
 
 ## Meeting Notes
+* [[Meeting Notes (2020 09 01)]]
 * [[Meeting Notes (2020 08 18)]]
 * [[Meeting Notes (2020 08 11)]]
 * [[Meeting Notes (2020 08 04)]]
