@@ -1,0 +1,4 @@
+- Soldering stations
+  - [Hakko FX888D-23BY Digital Soldering Station with T18-B, I, K, D16, D24, D32 Tips](https://www.amazon.com/Hakko-FX888D-23BY-Digital-Soldering-Station/dp/B010GGH9A6)
+  - [Aoyue 968A+ SMD Digital Hot Air Rework Station](https://www.amazon.com/Aoyue-968A-Digital-Rework-Station/dp/B006FA481G)
+  - [JBC Tools CD-1BQE Compact Soldering Station](https://www.amazon.com/dp/B07RBBXVPZ)
