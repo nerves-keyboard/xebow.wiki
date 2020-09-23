@@ -9,3 +9,5 @@
   - [X-Tronic's 3060-PRO 75 W Soldering Iron Station](https://www.amazon.com/X-Tronics-3060-PRO-Display-Soldering-Calibration/dp/B08274HBR5/ref=sr_1_6)
   - [Kester 2331ZX Water Soluble Flux Pen](https://www.amazon.com/Kester-2331ZX-Water-Soluble-White/dp/B0195UY2WW/ref=sr_1_1)
   - [HGMZZQ 60/40 Tin Lead Solder Wire with Rosin for Electrical Soldering 0.023 inch](https://www.amazon.com/HGMZZQ-Solder-Electrical-Soldering-0-6mm-0-22lbs/dp/B07BGW4245/ref=sr_1_1_sspa)
+  - [Jumper Wires Premium 6" M/F Pack of 100](https://www.sparkfun.com/products/9139)
+  - [Gikfun DIY SMD SMT Welding Practice Soldering Skill Training Board Ek7028](https://www.amazon.com/Gikfun-Welding-Practice-Soldering-Training/dp/B00VWB8F8K/)
