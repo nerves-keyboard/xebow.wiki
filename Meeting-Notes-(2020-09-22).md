@@ -1,4 +1,4 @@
-- Development kit PCBs have arrived
+- Development kit PCBs and most components have arrived
   - Just waiting on the hot swap key sockets
   - Need to validate that the LEDs can be soldered with an iron
 
