@@ -1,6 +1,5 @@
 - Development kit PCBs and most components have arrived
   - Just waiting on the hot swap key sockets
-  - Need to validate that the LEDs can be soldered with an iron
 
 - Soldering stations & accessories
   - [YIHUA 8786D I 2 in 1 Hot Air Rework and Soldering Iron Station](https://www.amazon.com/YIHUA-Soldering-Conversion-Temperature-Correction/dp/B07SCPZJYS/ref=sr_1_12)
