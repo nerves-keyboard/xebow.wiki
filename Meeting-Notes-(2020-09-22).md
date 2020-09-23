@@ -6,6 +6,6 @@
   - [YIHUA 8786D I 2 in 1 Hot Air Rework and Soldering Iron Station](https://www.amazon.com/YIHUA-Soldering-Conversion-Temperature-Correction/dp/B07SCPZJYS/ref=sr_1_12)
   - [YIHUA 862BD+ SMD ESD Safe 2 in 1 Soldering Iron Hot Air Rework Station](https://www.amazon.com/gp/product/B07RY5XWVG/ref=as_li_ss_tl)
   - [Hakko FX888D-23BY Digital Soldering Station with T18-B, I, K, D16, D24, D32 Tips](https://www.amazon.com/Hakko-FX888D-23BY-Digital-Soldering-Station/dp/B010GGH9A6)
-  - (X-Tronic's 3060-PRO 75 W Soldering Iron Station)[https://www.amazon.com/X-Tronics-3060-PRO-Display-Soldering-Calibration/dp/B08274HBR5/ref=sr_1_6]
-  - (Kester 2331ZX Water Soluble Flux Pen)[https://www.amazon.com/Kester-2331ZX-Water-Soluble-White/dp/B0195UY2WW/ref=sr_1_1]
-  - (HGMZZQ 60/40 Tin Lead Solder Wire with Rosin for Electrical Soldering 0.023 inch)[https://www.amazon.com/HGMZZQ-Solder-Electrical-Soldering-0-6mm-0-22lbs/dp/B07BGW4245/ref=sr_1_1_sspa]
+  - [X-Tronic's 3060-PRO 75 W Soldering Iron Station](https://www.amazon.com/X-Tronics-3060-PRO-Display-Soldering-Calibration/dp/B08274HBR5/ref=sr_1_6)
+  - [Kester 2331ZX Water Soluble Flux Pen](https://www.amazon.com/Kester-2331ZX-Water-Soluble-White/dp/B0195UY2WW/ref=sr_1_1)
+  - [HGMZZQ 60/40 Tin Lead Solder Wire with Rosin for Electrical Soldering 0.023 inch](https://www.amazon.com/HGMZZQ-Solder-Electrical-Soldering-0-6mm-0-22lbs/dp/B07BGW4245/ref=sr_1_1_sspa)
