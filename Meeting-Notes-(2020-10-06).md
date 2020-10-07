@@ -10,12 +10,12 @@
   - I2C LED matrix driver
     - Want to add the open & short detection
     - The anti-ghosting has configurable resistance we should configure
+    - It would be nice for the driver to automatically switch "pages"; a developer just calls the functionality they want
   - Software matrix layout description
     - Needed to leave holes (`:none`) in the logical layout to match the physical layout
     - When we get to using the PRUs it may obsolete the current keyboard layout implementation
     - If we come up with a protocol for the layout mapping we could have the keyboard server emit messages to that spec and be able to support input in a more generic way
     - On Xebow the key scan time was 20ms. The current implementation from Excalibur is 2ms.
-    - It would be nice for the driver to automatically switch "pages"; a developer just calls the functionality they want
 - We're going to need the frontend to do the key mappings soon
 - Boot
   - The RPI is super-slow!
