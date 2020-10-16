@@ -32,3 +32,7 @@
   - `with` statements vs. bang methods
     - Bang methods would be good for pipelining functions together, since the state should be captured after each function is called.
   - A nice thing about holding onto a struct as a ref is that a single GenServer can own all of the driver ICs on the I2C bus.
+
+## Resources
+
+![System Layers](https://user-images.githubusercontent.com/4755047/96203379-977a3d80-0f16-11eb-8763-00e364bad2c5.png)
