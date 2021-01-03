@@ -3,7 +3,7 @@ Welcome to the xebow wiki!
 * [Wireframes](https://www.figma.com/file/RMYWHeXJoDErWii1jm8C7k/Xebow)
 
 ## Media
-* [Product photo](Product Photo)
+* [[Product photo]]
 * [Elixir Mix 102: Nerves Powered Mechanical Keyboards with Chris Dosé](https://pca.st/1ydom0vn)
 * [Nerves-keyboard - Running a mechanical keyboard with Elixir](https://underjord.io/nerves-keyboard-running-a-mechanical-keyboard-with-elixir.html)
 
